@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 666e773578d20b6419313f8a307484de
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bala: {fileID: 4597467946028257179, guid: aefbdce81b65a9c4d9ccecfeed237952, type: 3}
+  - salida: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

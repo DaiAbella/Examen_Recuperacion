@@ -1,0 +1,22 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+[System.Serializable]
+
+public class Dialogos
+{
+
+    public string nombre;
+
+    [TextArea(3, 10)]
+
+    public string texto;
+
+    public Sprite personaje1;
+    
+    public Sprite personaje2;
+
+    public Sprite caja;
+
+}

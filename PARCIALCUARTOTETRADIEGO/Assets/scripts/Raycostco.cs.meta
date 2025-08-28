@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 468d5007fb337264988b08c14a859a4c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - particles: {fileID: 1780462794886431350, guid: 5f08a1d9cc5afb74093736c0688986a4, type: 3}
+  - partida: {instanceID: 0}
+  - bullet: {fileID: 1748534420734377455, guid: cd5d0bbb11bcae9448661e00a63b9212, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
